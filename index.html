@@ -20,7 +20,12 @@
 .shloka .sks{display:inline-block;margin-top:16px;padding:5px 12px;border:1px solid var(--line);border-radius:20px;font-size:10px;letter-spacing:1.8px}
 
 .public-counter-wrap{margin:22px auto 0;display:flex;justify-content:center}.public-counter{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border:1px solid var(--line);border-radius:999px;background:var(--panel2);color:var(--muted);font-size:12px;font-weight:700;letter-spacing:.3px;box-shadow:0 8px 24px -18px var(--accent)}
-#anatomy-lab{scroll-margin-top:90px}.lab-card{color:var(--text);text-decoration:none}.lab-card .text-btn{display:block;margin-top:auto}.lab-card:hover .text-btn{color:var(--text)}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+#anatomy-lab{scroll-margin-top:90px}.lab-card{color:var(--text);text-decoration:none}.lab-card .text-btn{display:block;margin-top:auto}.lab-card:hover .text-btn{color:var(--text)}
+.brand{gap:12px;text-decoration:none}.brand-logo{width:48px;height:48px;object-fit:contain;border-radius:12px;display:block}.brand-wordmark{display:block}.brand-wordmark small{display:block}
+.hero-art{display:flex;align-items:center;justify-content:center;min-width:0}.hero-logo{display:block;width:min(100%,440px);height:auto;max-height:390px;object-fit:contain;filter:drop-shadow(0 0 28px #087bff35)}
+@media(max-width:740px){.brand-logo{width:42px;height:42px}.hero-logo{width:min(82%,330px);max-height:270px}}
+
+</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
 .admin-actions{display:flex;gap:8px;align-items:center}.admin-btn{border:1px solid var(--accent);border-radius:12px;padding:9px 13px;background:var(--panel2);color:var(--accent);font-weight:750}.admin-panel{width:min(920px,100%);max-height:92vh}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.admin-field{display:grid;gap:5px;margin:9px 0}.admin-field label{font-size:12px;color:var(--muted);font-weight:700}.admin-field input,.admin-field select,.admin-field textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text)}.admin-field textarea{min-height:90px;resize:vertical}.admin-resource{border:1px solid var(--line);border-radius:12px;padding:12px;margin:8px 0;background:var(--panel2)}.admin-resource small{color:var(--muted)}.admin-resource-actions{display:flex;gap:8px;margin-top:9px}.admin-status{padding:10px 12px;border-radius:10px;background:var(--panel2);color:var(--muted);font-size:13px;margin:10px 0}.admin-status.error{color:#e58c9b}.admin-status.ok{color:var(--good)}.admin-hidden{display:none!important}.admin-tabs{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}.admin-tabs button{border:1px solid var(--line);background:var(--panel2);color:var(--text);border-radius:10px;padding:8px 12px}.admin-tabs button.active{background:var(--accent);color:#191327}.resource-meta{font-size:11px;color:var(--muted);margin-top:7px}.placement-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.placement-grid label{display:flex;align-items:center;gap:8px;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);color:var(--text);font-size:13px}.placement-grid input{width:auto!important}@media(max-width:620px){.admin-grid{grid-template-columns:1fr}.admin-actions{gap:5px}.admin-btn{padding:8px 9px;font-size:12px}}
 </style><style id="medvault-redesign">
@@ -121,7 +126,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
 </style>
 </head>
 <body><header class="site-header"><div class="shell nav">
-  <a class="brand" href="#" aria-label="MedVault home"><span class="mark">M<span>+</span></span><span>MEDVAULT<small>THE MBBS KNOWLEDGE BASE</small></span></a>
+  <a class="brand" href="#" aria-label="MedVault home"><img class="brand-logo" src="assets/medvault-logo.png" alt="MedVault logo"><span class="brand-wordmark">MEDVAULT<small>THE MBBS KNOWLEDGE BASE</small></span></a>
   <nav class="primary-nav" aria-label="Main navigation">
     <a href="#subjects">Subjects</a><a href="#anatomy-lab">Anatomy Lab</a><a href="#revision">Revision</a><a href="#library">Library</a><a href="#tools">Study tools</a>
   </nav>
@@ -136,13 +141,7 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-off
       <div class="hero-actions"><a class="hero-cta" href="#subjects">Explore subjects <span>↗</span></a><a class="hero-secondary" href="#library">Browse the library <span>→</span></a></div>
       <div class="hero-proof"><span><i>✓</i> Topic-wise learning</span><span><i>✓</i> Student-focused resources</span><span><i>✓</i> Quick revision</span></div>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-      <div class="art-core"><span class="art-cross">✳</span><b>MV</b><small>KNOWLEDGE<br>IN MOTION</small></div>
-      <div class="art-chip chip-top"><span>01</span> ANATOMY</div>
-      <div class="art-chip chip-right"><span>02</span> PHYSIOLOGY</div>
-      <div class="art-chip chip-bottom"><span>03</span> BIOCHEMISTRY</div>
-    </div>
+    <div class="hero-art"><img class="hero-logo" src="assets/medvault-logo.png" alt="MedVault medical education logo"></div>
   </div>
   <div class="hero-stats"><div><strong>03</strong><span>Core subjects</span></div><div><strong>01</strong><span>Step at a time</span></div><div><strong>08</strong><span>Things to learn</span></div><div class="stats-note">Build your medical foundation<br>one concept at a time.</div></div>
 </section>
